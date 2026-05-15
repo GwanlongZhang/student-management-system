@@ -1,0 +1,5 @@
+*.o
+*.db
+*.csv
+student_manager
+.DS_Store
